@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Bootstrap</title>
+    <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            border: 1px solid #000;
+            margin-bottom: 20px;
+        }
+
+        .content1 {
+            overflow-wrap: break-word;
+        }
+
+        .content2 {
+            width: 150px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+        <h3>Contoh Overflow di Bootstrap</h3>
+
+        <!-- Overflow Default (Visible) -->
+        <div class="box overflow-visible">
+            <div class="content1">Overflow visible: konten yang lebih besar tidak terpotong.</div>
+        </div>
+
+        <!-- Overflow Hidden -->
+        <div class="box overflow-hidden">
+            <div class="content1">Overflow hidden: konten yang lebih besar disembunyikan.</div>
+        </div>
+
+        <!-- Overflow Scroll -->
+        <div class="box overflow-scroll">
+            <div class="content1">Overflow scroll: scrollbar muncul untuk konten yang lebih besar.</div>
+        </div>
+
+        <!-- Overflow Auto -->
+        <div class="box overflow-auto">
+            <div class="content1">Overflow auto: scrollbar muncul hanya jika konten lebih besar.</div>
+        </div>
+
+        <h3>Contoh Overflow-x dan Overflow-y di Bootstrap</h3>
+
+        <!-- Overflow Scroll (X-axis) -->
+        <div class="box overflow-x-scroll">
+            <div class="content1">Overflow-x scroll: hanya sumbu-x yang bisa di-scroll.</div>
+        </div>
+
+        <!-- Overflow Scroll (Y-axis) -->
+        <div class="box overflow-y-scroll">
+            <div class="content1">Overflow-y scroll: hanya sumbu-y yang bisa di-scroll.</div>
+        </div>
+
+    </div>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

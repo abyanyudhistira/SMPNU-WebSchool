@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Layout Bootstrap</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+        }
+        main {
+            flex: 1;
+        }
+        .header {
+            background-color: #3498db;
+            color: white;
+            padding: 40px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .content-column {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 25px;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+        }
+        .content-column:hover {
+            transform: translateY(-5px);
+        }
+        .footer {
+            background-color: #34495e;
+            color: #ecf0f1;
+            padding: 20px 0;
+        }
+        .icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #3498db;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="text-center">Selamat Datang di Website Cihuyy</h1>
+            <p class="text-center lead">Temukan Informasi Menarik di Sini</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="content-column">
+            <div class="icon text-center">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <h2 class="text-center">Teknologi Terkini</h2>
+            <p>Jelajahi dunia teknologi terbaru dengan artikel-artikel kami yang informatif. Dari AI hingga blockchain, kami membahas semua tren terkini.</p>
+            <a href="#" class="btn btn-primary d-block">Baca Selengkapnya</a>
+        </div>
+        
+        <div class="content-column">
+            <div class="icon text-center">
+                <i class="fas fa-globe-asia"></i>
+            </div>
+            <h2 class="text-center">Berita Global</h2>
+            <p>Dapatkan update terbaru tentang peristiwa dunia. Kami menyajikan berita-berita penting dari berbagai belahan dunia untuk Anda.</p>
+            <a href="#" class="btn btn-success d-block">Lihat Berita</a>
+        </div>
+        
+        <div class="content-column">
+            <div class="icon text-center">
+                <i class="fas fa-paint-brush"></i>
+            </div>
+            <h2 class="text-center">Seni & Budaya</h2>
+            <p>Temukan keindahan seni dan kekayaan budaya dari seluruh Indonesia. Kami menghadirkan cerita-cerita menarik tentang warisan budaya kita.</p>
+            <a href="#" class="btn btn-danger d-block">Eksplorasi</a>
+        </div>
+    </main>
+
+    <footer class="footer mt-auto">
+        <div class="container">
+            <p class="text-center mb-0">&copy; 2024 Website Cihuyy. Semua hak cipta dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

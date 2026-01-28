@@ -1,0 +1,187 @@
+.hero-logo {
+    width: 170px;
+    /* Sesuaikan ukuran logo sesuai kebutuhan */
+    max-width: 100%;
+    /* Agar tetap responsif */
+  }
+
+  .custom-navbar {
+    background-color: #00712d;
+    height: 80px;
+  }
+
+  
+
+  .hero-section {
+    background: url('images/hero1.png');
+    color: white;
+    padding: 100px 0;
+    margin-top: 900px;
+    padding-top: 176px;
+  }
+
+  .hero1 {
+    height: 502px;
+  }
+
+  .hero2 {
+    height: 502px;
+  }
+
+  .hero3 {
+    height: 502px;
+    filter: brightness(50%);
+  }
+
+
+  .containers {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+  }
+
+  .footer-contact,
+  .footer-address,
+  .footer-social {
+    flex: 1;
+    margin: 10px;
+  }
+
+  .footer-bottom {
+    background-color: #00712d;
+    padding: 15px 10px;
+    text-align: center;
+    font-size: 14px;
+    border-top: 1px solid #fff;
+    /* Garis pembatas */
+    width: 40%;
+    /* Membuat garis lebih pendek */
+    margin: 20px auto 0;
+  }
+
+  .footer-bottom p {
+    margin: 5px 0;
+  }
+
+  .footer-bottom a {
+    color: #a2e642;
+    text-decoration: none;
+  }
+
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    /* Tengah secara vertikal */
+    justify-content: start;
+    /* Kiri secara horizontal */
+    flex: 1;
+    margin-right: 180px;
+    margin-left: -80px;
+  }
+
+  .footer-logo img {
+    width: 300px;
+    margin-right: 10px;
+  }
+
+  .footer-contact h3,
+  .footer-address h3,
+  .footer-social h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .footer-contact p,
+  .footer-address p {
+    margin: 10px 0;
+    font-size: 14px;
+  }
+
+  .map-button {
+    background-color: #a2e642;
+    color: #005d3b;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+
+  .map-button:hover {
+    background-color: #8cd135;
+  }
+
+  .footer-social .social-icons a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+  }
+
+  .footer-social .social-icons a:hover {
+    color: #a2e642;
+  }
+
+  .carousel-item {
+    height: -90vh;
+    /* Reduced from 100vh */
+    background: no-repeat center center scroll;
+    background-size: cover;
+  }
+
+  .carousel-caption {
+    bottom: 120px;
+    /* Reduced from 220px */
+    z-index: 2;
+  }
+
+  .carousel-caption h5 {
+    font-size: 32px;
+    /* Reduced from 45px */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    /* Reduced from 25px */
+  }
+
+  .carousel-caption p {
+    width: 80%;
+    /* Increased from 60% for better readability at smaller size */
+    margin: auto;
+    font-size: 16px;
+    /* Reduced from 18px */
+    line-height: 1.6;
+  }
+
+  .carousel-inner:before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  .carousel-caption.text-start {
+    left: 5%;
+    /* Posisi horizontal dari teks */
+    right: auto;
+    /* Nonaktifkan pengaturan kanan */
+    text-align: left;
+    margin-bottom: 70px;
+  }
+
+  .caption-left h5{
+    font-size: 50px;
+  }
+  .caption-left p {
+    color: #fff;
+    /* Warna teks */
+    font-size: 40px;
+  }
+
+  

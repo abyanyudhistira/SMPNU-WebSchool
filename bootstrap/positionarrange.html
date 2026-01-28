@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Bootstrap</title>
+    <link href="./css/bootstrap-utilities.css" rel="stylesheet">
+
+    <style>
+        .box {
+            width: 50px;
+            height: 50px;
+            background-color: #007bff; /* Mengganti dengan warna yang valid */
+        }
+
+        .container-box {
+            height: 300px;
+            background-color: #2a2d32;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="position-relative container-box">
+
+        <div class="position-absolute top-0 start-0 box"></div>
+        <div class="position-absolute top-0 end-0 box"></div>
+        <div class="position-absolute top-50 start-50 box"></div>
+        <div class="position-absolute bottom-50 end-50 box"></div>
+        <div class="position-absolute bottom-0 start-0 box"></div>
+        <div class="position-absolute bottom-0 end-0 box"></div> <!-- Perbaiki posisi ke 'end-0' -->
+
+    </div>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

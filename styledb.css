@@ -1,0 +1,225 @@
+/* ==== Global Styles ==== */
+:root {
+    --primary-color: #00712d;
+    --secondary-color: #237fcf;
+    --background-light: #f5f7fa;
+    --text-dark: #2c3e50;
+    --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    height: 100vh;
+    display: flex;
+}
+
+/* ==== Container Wrapper (Menampung Sidebar & Konten) ==== */
+.container-wrapper {
+    display: flex;
+    width: 100%;
+    height: 100vh; /* Mengisi seluruh layar */
+    overflow: hidden;
+}
+
+/* ==== Sidebar Styles ==== */
+.sidebar {
+    width: 280px;
+    height: 100vh;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    overflow-y: auto; /* Bisa di-scroll jika konten terlalu panjang */
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Sidebar */
+.sidebar-header {
+    padding: 25px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.user-avatar i {
+    font-size: 40px;
+    color: #fff;
+}
+
+.sidebar-header h3 {
+    color: white;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.sidebar-header p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9em;
+}
+
+/* Sidebar Menu */
+.sidebar-menu {
+    flex-grow: 1;
+    padding: 20px 0;
+}
+
+.menu-item {
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.menu-item:hover,
+.menu-item.active {
+    background: rgba(255, 255, 255, 0.1);
+    border-left-color: white;
+}
+
+.menu-item i {
+    margin-right: 15px;
+    font-size: 1.2em;
+    opacity: 0.8;
+}
+
+/* Sidebar Footer */
+.sidebar-footer {
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.logout-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.logout-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.logout-btn i {
+    margin-right: 10px;
+}
+
+/* ==== Main Content Styles ==== */
+.main-content {
+    flex-grow: 1;
+    margin-left: 280px; /* Memberi ruang untuk sidebar */
+    padding: 30px;
+    background-color: var(--background-light);
+    overflow-y: auto; /* Scroll jika konten terlalu panjang */
+}
+
+/* Header dalam Konten */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+}
+
+.welcome-text {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+/* ==== Dashboard Cards ==== */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--primary-color);
+}
+
+.card h3 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* ==== Responsive Adjustments ==== */
+@media (max-width: 768px) {
+    .container-wrapper {
+        flex-direction: zcolumn;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+}
