@@ -4,7 +4,7 @@ $username = "root";
 $password = "";
 $dbname = "sekolah_db";
 
-// Membuat koneksi
+// Membuat koneksii
 $conn = new mysqli($servername, $username, $password, $dbname);
 
 // Memeriksa koneksi
